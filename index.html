@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Техасский Холдем Покер</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="table">
+            <div class="pot-info">
+                Банк: <span class="pot-amount" id="potAmount">0</span> фишек
+            </div>
+            
+            <div class="community-cards" id="communityCards"></div>
+            
+            <div class="game-message" id="gameMessage">Новая игра. Нажмите "Новая раздача"</div>
+            
+            <div class="players" id="players"></div>
+            
+            <div class="controls">
+                <button onclick="game.newHand()">Новая раздача</button>
+                <button id="foldBtn" onclick="game.playerFold()" class="fold" disabled>Фолд</button>
+                <button id="callBtn" onclick="game.playerCall()" class="call" disabled>Колл</button>
+                <button id="raiseBtn" onclick="game.playerRaise()" class="raise" disabled>Рейз</button>
+            </div>
+            
+            <div class="bet-controls">
+                <input type="range" id="betSlider" min="10" max="100" value="10" step="10" disabled>
+                <div class="bet-amount" id="betAmount">10</div>
+            </div>
+        </div>
+    </div>
+<script src="./js/script.js"></script>
+</body>
+</html>
